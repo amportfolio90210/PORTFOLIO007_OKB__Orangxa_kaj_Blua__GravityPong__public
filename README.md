@@ -4,6 +4,11 @@
 
 A browser game in the style of Pong, with one twist: the ball falls under gravity, so it travels in arcs instead of straight lines. You have to aim and lob your shots, almost like volleyball. Gravity can also flip direction every time someone scores.
 
+[+]
+. Download the files in this directory to play the game.
+
+. Get the password from the code owner. [#devNote : see ISKCON 2025 -> September entries]
+
 ## How to run it
 
 The whole game is one file, `gravity-pong.html`, so there is nothing to install or build.
